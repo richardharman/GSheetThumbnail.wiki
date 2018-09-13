@@ -4,3 +4,8 @@ function onOpen() { var ss = SpreadsheetApp.getActiveSpreadsheet(); var menuItem
 
 Script 2
 function image() { var ss, urls, formulas; ss = SpreadsheetApp.getActiveSpreadsheet().getSheetByName('Sheet2'); urls = ss.getRange('a2:a').getValues(); formulas = []; for (var i = 0, len = urls.length; i < len; i++) { if (urls[i] =='') break; formulas.push(['=image("' + urls[i] + '")']); } ss.getRange(2, 2, formulas.length, 1).setFormulas(formulas); } 
+
+
+=mid(B2,53, 33)
+http://drive.google.com/uc?export=view&id=
+=CONCATENATE(D2,C2)
